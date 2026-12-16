@@ -1,0 +1,15 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: max
+    paths:
+        - src
+        - config
+        - lang
+    tmpDir: build/phpstan
+
+    # The package's own config directory (Larastan defaults to the host
+    # application's config_path(), which is the Testbench skeleton here).
+    configDirectories:
+        - %currentWorkingDirectory%/config

@@ -1,0 +1,21 @@
+# Dependencies (a library does not commit its lock file)
+/vendor/
+/node_modules/
+composer.lock
+
+# Tooling caches and reports
+/build/
+.phpunit.cache/
+.phpunit.result.cache
+/coverage/
+
+# Environment and local settings
+.env
+.env.*
+.claude/settings.local.json
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
